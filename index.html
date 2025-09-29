@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asada Tech | Soluciones y Soporte Tecnológico</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>
+      <span class="emoji-header">💻</span>
+      Asada Tech
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="#presentacion">Inicio</a></li>
+        <li><a href="#jefa">Sobre Shino</a></li>
+        <li><a href="#tienda">Tienda</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="presentacion">
+    <h2>Bienvenido a <span class="glow">Asada Tech</span></h2>
+    <p>
+      En Asada Tech ofrecemos soluciones digitales y tecnológicas a la medida.<br>
+      <strong>Programación web, soporte técnico y productos de calidad</strong>, todo en un solo lugar, con atención profesional y cercana de Shino Asada (Sinon).
+    </p>
+  </section>
+
+  <section id="jefa">
+    <h2>Conoce a la Jefa: Shino Asada (Sinon)</h2>
+    <div class="jefa-bio">
+      <img src="imagenes/télécharger (5).jpg" alt="Shino Asada (Sinon)" class="avatar">
+      <div>
+        <p>
+          <strong>Shino Asada</strong>, conocida como <em>Sinon</em>, es la fundadora y mente detrás de Asada Tech.<br>
+          Combina experiencia en programación y desarrollo digital con trato personalizado y honesto.<br>
+          Su objetivo es que cada cliente encuentre soluciones confiables, ya sea en proyectos web o en soporte técnico cotidiano.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tienda">
+    <h2><span class="emoji-store">🛍️</span> Tienda de Componentes y Accesorios <span class="emoji-store">🧩</span></h2>
+    <div class="productos">
+      <div class="producto destacado">
+        <div class="producto-icono">🖥️</div>
+        <h3>Kit de Montaje de PC <span class="etiqueta">Popular</span></h3>
+        <p>Ensamblaje de computadoras a medida, con asesoría personalizada.</p>
+        <div class="precio">$2,500 Euros</div>
+        <button onclick="comprar('Kit de Montaje de PC')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">💻</div>
+        <h3>Laptop Lenovo ThinkBook 14"</h3>
+        <p>Diseño elegante, potente y perfecto para trabajo en oficina o estudio.</p>
+        <div class="precio">$3,000 Euros</div>
+        <span class="etiqueta nuevo">Nuevo</span>
+        <button onclick="comprar('Laptop Lenovo ThinkBook 14')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🖥️</div>
+        <h3>Monitor Samsung 24" Full HD <span class="etiqueta oferta">Oferta</span></h3>
+        <p>Visualización nítida y cómoda para productividad o entretenimiento.</p>
+        <div class="precio oferta-precio">$1,000 Euros</div>
+        <button onclick="comprar('Monitor Samsung 24 Full HD')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">⌨️</div>
+        <h3>Teclado Mecánico Retroiluminado</h3>
+        <p>Ideal para escribir cómodamente y trabajar largas jornadas.</p>
+        <div class="precio">$400 Euros</div>
+        <button onclick="comprar('Teclado Mecánico Retroiluminado')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🖱️</div>
+        <h3>Mouse Inalámbrico Logitech</h3>
+        <p>Precisión, comodidad y libertad de movimiento.</p>
+        <div class="precio">$200 Euros</div>
+        <button onclick="comprar('Mouse Inalámbrico Logitech')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🔌</div>
+        <h3>Cable HDMI 2 metros</h3>
+        <p>Conéctate fácilmente a monitores, TVs y proyectores.</p>
+        <div class="precio">$60 Euros</div>
+        <button onclick="comprar('Cable HDMI 2 metros')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">💾</div>
+        <h3>SSD Kingston 480GB</h3>
+        <p>Mejora la velocidad y capacidad de tu PC o laptop.</p>
+        <div class="precio">$440 Euros</div>
+        <button onclick="comprar('SSD Kingston 480GB')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">📀</div>
+        <h3>Memoria RAM DDR4 8GB</h3>
+        <p>Optimiza el rendimiento de tu equipo con memoria adicional.</p>
+        <div class="precio">$325 Euros</div>
+        <button onclick="comprar('Memoria RAM DDR4 8GB')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🔋</div>
+        <h3>Fuente de Poder 500W</h3>
+        <p>Fuente eficiente y segura para tu PC de escritorio.</p>
+        <div class="precio">$300 Euros</div>
+        <button onclick="comprar('Fuente de Poder 500W')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🧹</div>
+        <h3>Kit de Limpieza para PC</h3>
+        <p>Incluye aire comprimido, brochas y paños especiales.</p>
+        <div class="precio">$125 Euros</div>
+        <button onclick="comprar('Kit de Limpieza para PC')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🔋</div>
+        <h3>Cargador Universal para Laptop</h3>
+        <p>Compatible con la mayoría de marcas y modelos.</p>
+        <div class="precio">$150 Euros</div>
+        <button onclick="comprar('Cargador Universal para Laptop')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">📷</div>
+        <h3>Cámara Web Full HD</h3>
+        <p>Videollamadas claras para trabajo y estudio.</p>
+        <div class="precio">$310 Euros</div>
+        <button onclick="comprar('Cámara Web Full HD')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🎧</div>
+        <h3>Audífonos con Micrófono</h3>
+        <p>Comunicación y sonido de calidad para reuniones y clases en línea.</p>
+        <div class="precio">$120 Euros</div>
+        <button onclick="comprar('Audífonos con Micrófono')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">🖨️</div>
+        <h3>Impresora HP Multifuncional</h3>
+        <p>Imprime, escanea y copia desde casa o la oficina.</p>
+        <div class="precio">$1,200 Euros</div>
+        <button onclick="comprar('Impresora HP Multifuncional')">Solicitar</button>
+      </div>
+      <div class="producto">
+        <div class="producto-icono">❄️</div>
+        <h3>Pasta Térmica</h3>
+        <p>Optimiza la temperatura de tu procesador y evita sobrecalentamientos.</p>
+        <div class="precio">$35 Euros</div>
+        <button onclick="comprar('Pasta Térmica')">Solicitar</button>
+      </div>
+    </div>
+    <div id="mensaje-compra"></div>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios de Asada Tech</h2>
+    <ul>
+      <li><b>Programación y desarrollo web:</b> Sitios web para empresas y particulares.</li>
+      <li><b>Reparación y mantenimiento:</b> PCs, laptops y dispositivos electrónicos.</li>
+      <li><b>Soluciones tecnológicas personalizadas:</b> Adaptamos la tecnología a tus necesidades.</li>
+      <li><b>Venta y asesoría:</b> Componentes y accesorios tecnológicos.</li>
+    </ul>
+    <button class="contacto-btn" onclick="abrirFormulario()">Solicitar información o presupuesto</button>
+    <div id="mensaje-contacto"></div>
+  </section>
+
+  <!-- Formulario Modal -->
+  <div id="modal-formulario" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="cerrarFormulario()">&times;</span>
+      <h3>Solicitar información o presupuesto</h3>
+      <form id="infoForm">
+        <label for="nombrePersonaje">Nombre de tu personaje:</label>
+        <input type="text" id="nombrePersonaje" name="nombrePersonaje" required placeholder="Ej: Shino Asada (Sinon)">
+        <label for="correoUsuario">Tu correo electrónico (opcional):</label>
+        <input type="email" id="correoUsuario" name="correoUsuario" placeholder="Ej: tu@email.com">
+        <label for="mensajeUsuario">¿Qué necesitas?</label>
+        <textarea id="mensajeUsuario" name="mensajeUsuario" required placeholder="Describe tu solicitud o pregunta"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <div id="form-status"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>
+      &copy; 2025 Asada Tech.<br>
+      Negocio atendido por Shino Asada (Sinon).<br>
+      Atención personalizada en soluciones digitales y tecnológicas.
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
